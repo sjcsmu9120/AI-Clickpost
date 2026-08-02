@@ -3,7 +3,8 @@ import {
   SystemOverviewStats, OutboundSequence, SignalItem 
 } from '../types';
 
-const API_BASE = '/api/v1';
+// Same-origin on Vercel (rewrites /api → FastAPI). Override with VITE_API_BASE if needed.
+const API_BASE = (import.meta as any).env?.VITE_API_BASE || '/api/v1';
 
 /** Abort hung requests so the dashboard never stays on "Loading..." forever. */
 async function fetchJson<T>(url: string, init?: RequestInit, timeoutMs = 20000): Promise<T> {

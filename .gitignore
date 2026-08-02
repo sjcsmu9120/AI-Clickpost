@@ -26,6 +26,9 @@ npm-debug.log*
 Thumbs.db
 Desktop.ini
 
+# Vercel
+.vercel/
+
 # Local runtime dumps (keep sample structure if needed)
 # backend/app/data/collected/*.json
 # backend/app/data/exports/*
@@ -35,3 +38,5 @@ backend/app/data/exports/*
 !backend/app/data/exports/.gitkeep
 backend/app/data/collected/*
 !backend/app/data/collected/.gitkeep
+
+.vercel
