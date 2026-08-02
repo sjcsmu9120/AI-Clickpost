@@ -1,0 +1,26 @@
+id,brand_name,domain,vertical,estimated_gmv,icp_fit,location,notes
+acc_1,Chubbies,chubbiesshorts.com,Apparel & Lifestyle,$45M - $70M,true,"Austin, TX",High order volume during summer peak; active returns friction reported on social channels.
+acc_2,Rothy's,rothys.com,Sustainable Footwear & Fashion,$80M - $100M,true,"San Francisco, CA",Currently evaluating Loop Returns migration; recent CX Leadership job posting detected.
+acc_3,Brooklinen,brooklinen.com,Home Goods & Bedding,$60M - $85M,true,"Brooklyn, NY",Hiring VP of Logistics Ops & Returns; expanding physical store footprint across US.
+acc_4,Solo Stove,solostove.com,Outdoor Equipment & Home,$70M - $95M,true,"Coppell, TX",High seasonal exchanges/warranty claims; complaint spikes on Reddit regarding return processing delays.
+acc_5,Vuori,vuoriclothing.com,Performance Apparel,$90M - $100M+,true,"Encinitas, CA",Rapid national retail expansion straining post-purchase returns & omni-channel exchange logistics.
+acc_6,Outdoor Voices,outdoorvoices.com,Activewear,$25M - $40M,true,"Austin, TX",Restructuring CX operations; recently hired new VP of Customer Experience & Operations.
+acc_7,Blueland,blueland.com,Eco-friendly Cleaning & Home,$15M - $30M,true,"New York, NY",Sub-optimal subscription returns/refill exchanges; hiring Logistics Lead.
+acc_8,True Classic,trueclassictees.com,Men's Apparel,$75M - $95M,true,"Los Angeles, CA",High exchange frequency due to sizing; currently on legacy AfterShip setup looking for automation.
+acc_9,Feastables,feastables.com,Snacks & Food D2C,$40M - $65M,true,"Greenville, NC",Massive viral growth; shipping melt/damage replacement requests causing CX friction.
+acc_10,Kosas,kosas.com,Clean Beauty & Cosmetics,$35M - $55M,true,"Los Angeles, CA",Strict hygiene return rules driving high ticket volume; looking for CX automation.
+acc_11,Olipop,drinkolipop.com,Beverages D2C,$50M - $80M,true,"Oakland, CA",Expanding direct subscriber program; hiring Logistics Operations Lead.
+acc_12,Magic Spoon,magicspoon.com,Breakfast & Cereal D2C,$30M - $50M,true,"New York, NY",Flavor swap requests and package damage claims straining customer support team.
+acc_13,Liquid Death,liquiddeath.com,Beverages & Apparel,$80M - $100M,true,"Santa Monica, CA",Hyper-growth brand expanding merch & beverage subscriptions; replacing legacy post-purchase stack.
+acc_14,Poppi,drinkpoppi.com,Functional Soda D2C,$60M - $90M,true,"Austin, TX",Scaling D2C order volume rapidly; review mentions delayed refund processing.
+acc_15,Graza,graza.co,Specialty Olive Oil D2C,$15M - $35M,true,"Brooklyn, NY",Spurt in holiday gifting & subscription volume; actively looking for CX & Fulfillment lead.
+acc_16,Ridge Wallet,ridge.com,EDC Accessories & Gear,$70M - $95M,true,"Santa Monica, CA",High volume warranty returns and replacement parts; dissatisfied with Redo return costs.
+acc_17,Manscaped,manscaped.com,Grooming & Personal Care,$85M - $100M,true,"San Diego, CA",Global expansion causing international return portal fragmentation; hiring CX Ops Lead.
+acc_18,Native Deodorant,nativedeo.com,Personal Care (P&G D2C),$50M - $80M,true,"San Francisco, CA",High subscription churn driven by difficult swap/return experience.
+acc_19,Beardbrand,beardbrand.com,Men's Grooming,$8M - $18M,true,"Austin, TX",Re-platforming store and vendor ecosystem; CTO evaluating automated return workflows.
+acc_20,Caraway,carawayhome.com,Cookware & Kitchen,$40M - $65M,true,"New York, NY",Heavy cookware return shipping costs creating profit drag; hiring Head of Supply Chain & Returns.
+acc_21,Our Place,fromourplace.com,Cookware & Kitchenware,$50M - $75M,true,"Los Angeles, CA",High return rates during peak Q4 sales; Reddit posts highlighting slow customer service refund turnaround.
+acc_22,Jones Road Beauty,jonesroadbeauty.com,Cosmetics & Skincare,$30M - $50M,true,"Montclair, NJ",Bobbi Brown's brand scaling fast; hiring Customer Experience Manager to optimize return policy.
+acc_23,Tushy,hellotushy.com,Bathroom & Bidet D2C,$20M - $40M,true,"Brooklyn, NY",Fitment/compatibility returns require clear pre-return customer triage.
+acc_24,Momofuku Goods,shop.momofuku.com,Pantry & Chili Crunch D2C,$12M - $25M,true,"New York, NY",Expanding wholesale & D2C synergy; new Head of E-Commerce appointed.
+acc_25,Parade Underwear,yourparade.com,Intimates & Apparel,$25M - $45M,true,"New York, NY",Brand relaunch & restructuring; complaint signals regarding store credit vs refund speed.

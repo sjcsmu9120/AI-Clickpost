@@ -1,0 +1,37 @@
+# Secrets — never commit
+.env
+**/.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env.local
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+*.log
+npm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local runtime dumps (keep sample structure if needed)
+# backend/app/data/collected/*.json
+# backend/app/data/exports/*
+
+# Optional: ignore generated exports noise (uncomment to keep repo light)
+backend/app/data/exports/*
+!backend/app/data/exports/.gitkeep
+backend/app/data/collected/*
+!backend/app/data/collected/.gitkeep
