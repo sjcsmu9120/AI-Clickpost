@@ -3,6 +3,33 @@
 
 An enterprise-grade, full-stack AI platform built for ClickPost's Sales Development function. It identifies buying intent signals across **25 target US D2C brands** ($5M–$100M GMV), scores accounts with explainable rationale, ranks companies, and generates personalized, signal-grounded 2-touch outbound sequences (LinkedIn message + follow-up email), then **exports results to CSV**.
 
+Deployment on Vercel- https://ai-clickpost.vercel.app/
+<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/abe96e4f-1d7d-4b65-8888-9ea6e7196324" />
+
+<img width="1920" height="1080" alt="Screenshot (2)" src="https://github.com/user-attachments/assets/b9221fc6-ef0b-45a4-b343-961ac0e6d437" />
+<img width="1920" height="1080" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/6547eb6f-264c-4ec1-a30f-37ba059ab445" />
+<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/44d300a1-c0d9-4d94-8683-d2c1715bdc92" />
+
+<img width="1920" height="1080" alt="Screenshot (5)" src="https://github.com/user-attachments/assets/9a62b4e3-686c-4474-b4d6-9daee1d5355f" />
+<img width="1920" height="1080" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/18d35b89-ff03-4e08-9c67-24425dc0f35d" />
+
+<img width="1920" height="1080" alt="Screenshot (7)" src="https://github.com/user-attachments/assets/64e31f44-d280-49da-82ed-33225ef76cd5" />
+<img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/fd817e3b-46e0-4279-9582-b6fbd25b6551" />
+<img width="1920" height="1080" alt="Screenshot (8)" src="https://github.com/user-attachments/assets/48a08a81-388c-4dfa-99ae-2b081b70bfe9" />
+
+<img width="1920" height="1080" alt="Screenshot (9)" src="https://github.com/user-attachments/assets/30119a93-8cdb-4036-9ed3-48beb1229a0f" />
+<img width="1920" height="1080" alt="Screenshot (15)" src="https://github.com/user-attachments/assets/25bcc584-e23e-4458-a49e-080f3c4a0af7" />
+<img width="1920" height="1080" alt="Screenshot (14)" src="https://github.com/user-attachments/assets/5b491458-39e8-40ff-a0e9-e6574b4635ce" />
+<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/1638858c-e88d-4410-9a98-0650ea3a146b" />
+<img width="1920" height="1080" alt="Screenshot (12)" src="https://github.com/user-attachments/assets/192f7380-aeb6-4518-83f1-3a3a908a48b0" />
+<img width="1920" height="1080" alt="Screenshot (11)" src="https://github.com/user-attachments/assets/5c9143da-03cb-40c0-bf92-b6ae9f4a96bb" />
+<img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/0e2cbcf1-3bc4-4d48-915f-81b6c8775871" />
+
+
+
+
+
+
 ---
 
 ## Final Outputs (Assignment Pack)
@@ -69,7 +96,7 @@ Final Report + Memo + README
 | **4 — Signal Extraction** | Hiring, Complaints, Tech-Stack, Growth, Triggers | `signal_capturer.py`, `signals_db.py` |
 | **5 — Intent Scoring** | Weighted explainable scores + sales defense | `intent_scorer.py` |
 | **6 — Ranking** | Sort all brands; Top-5 | `/api/v1/ranking?top_n=5` |
-| **7 — LLM Outbound** | Gemini / Grok / OpenAI / Heuristic | `llm_service.py`, `outbound_gen.py` |
+| **7 — LLM Outbound** | Gemini / Grok | `llm_service.py`, `outbound_gen.py` |
 | **8 — Export** | CSV: Brand, Signals, Score, LinkedIn, Email | `/api/v1/export/csv` + UI tab |
 
 ---
@@ -136,10 +163,8 @@ Supports **Google Gemini**, **X.AI Grok / Groq**, **OpenAI**, and a zero-depende
 ```env
 # backend/.env
 PORT=8090
-GEMINI_API_KEY=
 GROK_API_KEY=
-OPENAI_API_KEY=
-AI_PROVIDER=grok   # gemini | grok | openai | heuristic
+AI_PROVIDER=grok   # grok
 ```
 
 Keys are optional (set in `backend/.env`). Without keys, heuristic templates still generate signal-grounded LinkedIn + email copy.
